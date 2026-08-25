@@ -24,8 +24,8 @@ _Bot → Reset Token_
 
 _Bot → Privileged Gateway Intents_
 
-muss mindestens folgender Intent aktiviert werden:
+# muss mindestens folgender Intent aktiviert werden:
 
-Server Members Intent
+`Server Members Intent`
 
-Dieser wird benötigt, damit der Bot Discord-Mitglieder korrekt verwalten kann.
+`Dieser wird benötigt, damit der Bot Discord-Mitglieder korrekt verwalten kann.`
