@@ -3,7 +3,7 @@
 
 https://github.com/stmfinn/fraktions-bot.wiki.git
 
-[Über den Bot](https://github.com/stmfinn/fraktions-bot.wiki.git)
+[Über den Bot](https://github.com/stmfinn/fraktions-bot.wiki)
 [Voraussetzungen](https://github.com/stmfinn/fraktions-bot/wiki/_Footer/_edit#voraussetzungen)
 [Discord-Bot einrichten](https://github.com/stmfinn/fraktions-bot/wiki/_Footer/_edit#discord-bot-einrichten)
 [Projekt installieren](https://github.com/stmfinn/fraktions-bot/wiki/_Footer/_edit#projekt-installieren)
