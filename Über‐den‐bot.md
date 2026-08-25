@@ -19,23 +19,23 @@ _.env-Konfiguration_
 
 ## Der Bot bietet unter anderem:
 
-**Fraktionen erstellen**
-**Fraktionen umbenennen**
-**Fraktionen auflösen**
-**Fraktionen beitreten**
-**Fraktionen verlassen**
-**Mitglieder kicken**
-**eigene Ränge erstellen**
-**Ränge löschen**
-**Ränge vergeben**
-**individuelle Rangrechte**
-**private Fraktions-Infokanäle**
-**automatische Discord-Rollen**
-**automatisches Fraktions-Panel**
-**Dropdown zum Beitreten**
-**Fraktionsübersichten**
-**Team-Verwarnungen**
-**Verwarnungshistorie**
-**Verwarnungen zurückziehen**
-**Zwangsauflösung durch das Team**
-**Bestätigungsdialoge für kritische Aktionen**
+* Fraktionen erstellen
+* Fraktionen umbenennen
+* Fraktionen auflösen
+* Fraktionen beitreten
+* Fraktionen verlassen
+* Mitglieder kicken
+* eigene Ränge erstellen
+* Ränge löschen
+* Ränge vergeben
+* individuelle Rangrechte
+* private Fraktions-Infokanäle
+* automatische Discord-Rollen
+* automatisches Fraktions-Panel
+* Dropdown zum Beitreten
+* Fraktionsübersichten
+* Team-Verwarnungen
+* Verwarnungshistorie
+* Verwarnungen zurückziehen
+* Zwangsauflösung durch das Team
+* Bestätigungsdialoge für kritische Aktionen
