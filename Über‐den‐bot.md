@@ -1,15 +1,18 @@
-Über den Bot
+# Über den Bot
 
-Der Fraktions-Bot ist ein vollständiges Fraktions- und Gang-System für Discord-RP-Server.
+**Der Fraktions-Bot ist ein vollständiges Fraktions- und Gang-System für Discord-RP-Server.**
 
-Der Bot basiert auf:
+**Der Bot basiert auf:**
 
-Python
-discord.py
-Discord Slash Commands
-SQLite
-Persistent Views
-.env-Konfiguration
+> Python
+> discord.py
+> Discord Slash Commands
+> SQLite
+> Persistent Views
+> .env-Konfiguration
+
+***
+
 
 Es wird kein externer Datenbankserver benötigt. Die komplette Datenbank wird lokal als SQLite-Datei gespeichert.
 
