@@ -39,4 +39,5 @@ _.env-Konfiguration_
 * Verwarnungen zurückziehen
 * Zwangsauflösung durch das Team
 * Bestätigungsdialoge für kritische Aktionen
+
 [showcase.webm](https://github.com/user-attachments/assets/7bde5d05-f5a2-428e-bcdd-7471627157ce)
