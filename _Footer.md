@@ -6,3 +6,5 @@
 
 
 * **Über den Bot**
+* ** Voraussetzungen**
+* **bot einrichten**
