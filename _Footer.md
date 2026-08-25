@@ -1,0 +1,3 @@
+# Fraktions-Bot – Wiki
+# Inhaltsverzeichnis
+
